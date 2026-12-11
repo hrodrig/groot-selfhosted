@@ -2,6 +2,24 @@ apiVersion: v1
 entries:
   groot:
   - apiVersion: v2
+    appVersion: v1.3.7
+    created: "2026-12-11T21:38:21.725245837Z"
+    description: Scheduled in-cluster Kubernetes log collection with GROOT
+    digest: 3ecc6279082d953cfc483c37d8e4f43fee313cd656d66f28a0a0fdddc7eb62dc
+    home: https://github.com/hrodrig/groot-selfhosted
+    keywords:
+    - kubernetes
+    - logs
+    - incident-response
+    name: groot
+    sources:
+    - https://github.com/hrodrig/groot
+    - https://github.com/hrodrig/groot-selfhosted
+    type: application
+    urls:
+    - https://github.com/hrodrig/groot-selfhosted/releases/download/groot-0.1.21/groot-0.1.21.tgz
+    version: 0.1.21
+  - apiVersion: v2
     appVersion: v1.3.2
     created: "2026-11-19T16:17:46.445620958Z"
     description: Scheduled in-cluster Kubernetes log collection with GROOT
@@ -343,4 +361,4 @@ entries:
     urls:
     - https://github.com/hrodrig/groot-selfhosted/releases/download/groot-0.1.1/groot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-11-19T16:17:46.445709933Z"
+generated: "2026-12-11T21:38:21.725350972Z"
