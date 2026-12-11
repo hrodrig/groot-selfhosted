@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.19] - 2026-12-11
+
 ### Changed
 
 - Upstream pin bumped to **v1.3.7** (Go **1.27.5**; scanner gates / CI supply-chain; `x/net` floor **v0.65.0**). Helm chart **`version:`** **0.1.21**, **`appVersion`** **`v1.3.7`**.
